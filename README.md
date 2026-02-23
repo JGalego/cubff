@@ -24,5 +24,9 @@ You can then run a simulation, for example with
 
   `bin/main --lang bff_noheads`
 
+To generate a video visualization (GIF or MP4):
+
+  `python3 python/run_and_visualize.py --lang bff_noheads --epochs 1000 -o output.gif`
+
 The file `cubff.py` provides an example of how to use the Python bindings.
 
